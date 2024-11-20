@@ -203,3 +203,5 @@ router.post('/agendarConsulta', async (req, res) => {
 
 module.exports = router;
 
+
+![SaudeEmDia_Architecture_Diagram](https://github.com/user-attachments/assets/54185feb-4626-4f7e-941e-51228b4fb0b1)
